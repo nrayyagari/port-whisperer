@@ -1,0 +1,10 @@
+[project]
+name = "port-whisperer"
+version = "0.1.0"
+description = "A beautiful CLI tool to see what's running on your ports - with Docker container support"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ports = "port_whisperer:main"
